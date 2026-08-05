@@ -1,0 +1,14 @@
+module MastermindQmlView
+typeinfo appMastermindQmlView.qmltypes
+#prefer :/MastermindQmlView/
+Piece 1.0 Piece.qml
+PiecesBar 1.0 PiecesBar.qml
+PiecesView 1.0 PiecesView.qml
+IndicatorsSquare 1.0 IndicatorsSquare.qml
+ChoicePiecesBar 1.0 ChoicePiecesBar.qml
+DraggablePiece 1.0 DraggablePiece.qml
+PlayerChosenPiecesBar 1.0 PlayerChosenPiecesBar.qml
+ValidatorButton 1.0 ValidatorButton.qml
+Main 1.0 Main.qml
+IndicatorsView 1.0 IndicatorsView.qml
+
