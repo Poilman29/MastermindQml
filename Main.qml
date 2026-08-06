@@ -56,10 +56,6 @@ Window {
     ChoicePiecesBar{
         id: choicePiecesBar
         anchors.top : playerChosenPiecesBar.bottom
-        anchors.topMargin: pieceSize / 2/// TODO fix it on pieces
-        // anchors.top: piecesView.bottom                
+        anchors.topMargin: pieceSize / 2/// TODO fix it on pieces             
     }
-
-
-
 }
