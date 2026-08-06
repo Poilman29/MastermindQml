@@ -23,7 +23,7 @@ Rectangle{
             MouseArea{
                 anchors.fill : parent
                 onClicked: {
-                    // mvdlg.getMessage()
+                    mvdlg.getMessage()
                     // console.log("Click on Validate")
 
                     // TODO reload the whole game

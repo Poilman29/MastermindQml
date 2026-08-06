@@ -29,7 +29,7 @@ Rectangle{
     }
 
     function reset(){
-        //console.log("Entering PieceBar : try to set colors "+p1.color, p2.color, p3.color, p4.color)
+        //console.log("Entering PieceBar : try to reset colors "+p1.color, p2.color, p3.color, p4.color)
 
         piece1.color = "lightgrey"
         piece2.color = "lightgrey"
