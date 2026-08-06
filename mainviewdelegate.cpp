@@ -81,7 +81,6 @@ int MainViewDelegate::checkNbGoodPlaces(QColor p1Color, QColor p2Color, QColor p
                                          QColor r1Color, QColor r2Color, QColor r3Color, QColor r4Color)
 {
 
-    int result = 0;
     std::vector<int> goodPlaceVector;
 
     resultColors.clear();
@@ -103,20 +102,9 @@ int MainViewDelegate::checkNbGoodPlaces(QColor p1Color, QColor p2Color, QColor p
 
     for(int i =0 ; i< playerColors.size() ; i++){
         if(resultColors.at(i) == playerColors.at(i)){
-            //result++;
             goodPlaceVector.push_back(i);
-            // resultColors.removeAt(i);
-            // playerColors.removeAt(i);
         }
     }
-
-    // for (auto playerColor : playerColors){
-    //     for(auto resultColor : resultColors){
-    //         if(playerColor == resultColor){
-    //             result++;
-    //         }
-    //     }
-    // }
 
     std::cout << " +++ In checkGoodPlace +++" << std::endl;
     for(int i = 0 ; i< goodPlaceVector.size(); i++){
@@ -133,7 +121,6 @@ int MainViewDelegate::checkNbGoodPlaces(QColor p1Color, QColor p2Color, QColor p
     std::cout << std::endl;
 
     return goodPlaceVector.size();
-    // return result;
 }
 
 
